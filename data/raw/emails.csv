@@ -1,0 +1,6 @@
+id,text,label
+1,"Hello, I hope you're well. Can we schedule a call for next week?",ham
+2,"Congratulations! You've won a $1000 gift card. Click here to claim.",spam
+3,"Please review the attached invoice and let me know if you have questions.",ham
+4,"This is your last chance to get the deal. Act now!",spam
+5,"Meeting agenda for our project sync attached.",ham

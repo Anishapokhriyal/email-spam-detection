@@ -1,0 +1,22 @@
+
+
+{
+  "email": {
+    "address": "your-email@gmail.com",
+    "password": "your-app-password",
+    "imap_server": "imap.gmail.com"
+  },
+  "twilio": {
+    "account_sid": "your-twilio-account-sid",
+    "auth_token": "your-twilio-auth-token",
+    "from_number": "+1234567890"
+  },
+  "notification": {
+    "phone_number": "+1234567890"
+  },
+  "model": {
+    "name": "naive_bayes"
+  },
+  "spam_threshold": 0.7,
+  "check_interval_minutes": 5
+}
